@@ -14,8 +14,8 @@
 }
 
 html, body {
-    min-height: 100vh; /* Aproveitando: para altura total, usa-se min-height em vez de min-width */
-    background-color: darkgray; /* 'dark' sozinho não é uma cor válida no CSS */
+    min-height: 100vh; 
+    background-color: darkgray; 
     font-family: var(--fonte1);
 }
 
